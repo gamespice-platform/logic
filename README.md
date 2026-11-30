@@ -1,4 +1,4 @@
-[![Logic - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/146-gs-logic)
+[![Logic - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/logic/main/docs/banner.png)](https://moddingcommunity.com/a/146-gs-logic)
 
 Map-side logic as data, for Godot 4.7+. Named entities have inputs and outputs, and a list of connections says *when this entity's output fires, send that input to that entity, after a delay*. Relays, counters, timers, auto entities, branches, compares and cases are built in, and anything else is a `node` that hands the input back to your game. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
