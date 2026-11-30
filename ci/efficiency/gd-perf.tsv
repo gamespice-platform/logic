@@ -1,0 +1,26 @@
+# gd-perf
+# Baselines only shrink: scripts/<gate> --update lowers or drops entries and refuses to add.
+addons/gs_logic/core/gs_logic_config.gd::profile_schemas::alloc	1
+addons/gs_logic/core/gs_logic_config.gd::profile_schemas::untyped_array	1
+addons/gs_logic/core/gs_logic_config.gd::schema::alloc	2
+addons/gs_logic/core/gs_logic_config.gd::schema::string_build	2
+addons/gs_logic/core/gs_logic_config.gd::schema::untyped_array	2
+addons/gs_logic/core/gs_logic_entity.gd::<members>::untyped_array	1
+addons/gs_logic/core/gs_logic_entity.gd::_case::string_build	2
+addons/gs_logic/core/gs_logic_entity.gd::_counter::string_build	1
+addons/gs_logic/core/gs_logic_entity.gd::make::untyped_array	1
+addons/gs_logic/runtime/gs_logic_graph.gd::<members>::untyped_array	4
+addons/gs_logic/runtime/gs_logic_graph.gd::_drain::emit_in_loop	1
+addons/gs_logic/runtime/gs_logic_graph.gd::_drain::string_build	4
+addons/gs_logic/runtime/gs_logic_graph.gd::_drain::untyped_array	1
+addons/gs_logic/runtime/gs_logic_graph.gd::_enqueue::alloc	1
+addons/gs_logic/runtime/gs_logic_graph.gd::_enqueue::string_build	1
+addons/gs_logic/runtime/gs_logic_graph.gd::cancel_pending::string_build	1
+addons/gs_logic/runtime/gs_logic_graph.gd::fire::string_build	2
+addons/gs_logic/runtime/gs_logic_graph.gd::load_document::untyped_array	5
+addons/gs_logic/runtime/gs_logic_graph.gd::restore::alloc	5
+addons/gs_logic/runtime/gs_logic_graph.gd::restore::dynamic_call	1
+addons/gs_logic/runtime/gs_logic_graph.gd::restore::string_build	6
+addons/gs_logic/runtime/gs_logic_graph.gd::restore::untyped_array	5
+addons/gs_logic/runtime/gs_logic_graph.gd::snapshot::alloc	7
+addons/gs_logic/runtime/gs_logic_graph.gd::snapshot::untyped_array	4
