@@ -93,11 +93,7 @@ No shipped game uses it yet; the example scene shows it.
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
 
-## Licence
-
-MIT. See [LICENSE](LICENSE). Only the TMC back-end web infrastructure is not open source.
-
-## Status: work in progress
+## Status
 
 GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
 
@@ -105,6 +101,9 @@ It is also a very large codebase: 94 public repositories in this organisation, m
 
 - Works today: Map-side logic as data, for Godot 4.7+. Named entities have inputs and outputs, and a list of connections says *when this entity's output fires, send that input to that entity, after a delay*. Relays, counters, timers, auto entities and more.
 - Tested: headless suite `logic_selftest.tscn`.
-- In use: games in Zee's Games run it on live servers.
 - Not ready: the API is still moving; the latest tag is `v0.2.0` and any tag can still bring breaking changes.
 - Problems and plans: [issue tracker](https://github.com/gamespice-platform/logic/issues).
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). Only the TMC back-end web infrastructure is not open source.
