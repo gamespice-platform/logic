@@ -6,10 +6,23 @@ A [GameSpice](https://gamespice.net) addon under the MIT licence, built with Cla
 
 Wiring a map with names, inputs, outputs and delays is small and readable, and it is what converted maps already carry. This addon is that model with no engine entities, no scenes and no clock of its own: you feed it time, and it tells you what to do.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_logic/` and `addons/gs_core/` into your project.
 2. Enable GameSpice Logic in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/logic
+cp -r logic/addons/gs_logic your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Class | What it does |
+| --- | --- |
+| `GSLogicConfig` | Every tunable of Logic. Layered like any config: defaults, `cfg/addon/gs_logic/*.yml`, the game tier, `GS_LOGIC_*` environment, then `--logic-*` flags. |
+| `GSLogicEntity` | s case<key> (the text that selects it) node any input is handed to the game (GSLogicGraph.node_input) outputs the game fires with GSLogicGraph.emit_output Input and output names are not case sensitive. |
+| `GSLogicGraph` | A graph of [GSLogicEntity] joined by connections, run on a clock the caller advances. |
 
 ## Quick start
 
